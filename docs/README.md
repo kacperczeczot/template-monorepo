@@ -10,12 +10,12 @@ Katalog przeznaczony na dokumentację merytoryczną, architekturę systemową or
 
 ## 1. Struktura i Podkatalogi Dokumentacji
 
-| Sekcja | Ścieżka | Status | Kiedy stosować? |
-| :--- | :--- | :--- | :--- |
-| Standardy Inżynieryjne | [docs/STANDARDS.md](STANDARDS.md) | 🔴 `[WYMAGANY]` | Zgodność ze standardami zewnętrznymi, progi coverage, link do SSOT |
-| Rejestr Decyzji (ADR) | [docs/adr/](adr/README.md) | 🔴 `[WYMAGANY]` | W każdym monorepo do rejestrowania kluczowych wyborów architektonicznych |
-| Architektura Systemu | [docs/architecture/](architecture/README.md) | 🟡 `[ZALECANY]` | Diagramy C4, przepływy danych między aplikacjami a serwisami |
-| Specyfikacje API | [docs/api/](api/README.md) | ⚪ `[OPCJONALNY]` | Gdy workspace wystawia publiczne/wewnętrzne kontrakty API (OpenAPI, GraphQL, gRPC) |
+| Dokument | Status | Kiedy stosować? |
+| :--- | :--- | :--- |
+| [Standardy Inżynieryjne (`docs/STANDARDS.md`)](STANDARDS.md) | 🔴 `[WYMAGANY]` | Zgodność ze standardami zewnętrznymi, progi coverage, link do SSOT |
+| [Rejestr Decyzji ADR (`docs/adr/`)](adr/README.md) | 🔴 `[WYMAGANY]` | W każdym monorepo do rejestrowania kluczowych wyborów architektonicznych |
+| [Architektura Systemu (`docs/architecture/`)](architecture/README.md) | 🟡 `[ZALECANY]` | Diagramy C4, przepływy danych między aplikacjami a serwisami |
+| [Specyfikacje API (`docs/api/`)](api/README.md) | ⚪ `[OPCJONALNY]` | Gdy workspace wystawia publiczne/wewnętrzne kontrakty API (OpenAPI, GraphQL, gRPC) |
 
 
 ---
