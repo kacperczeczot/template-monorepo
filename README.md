@@ -8,23 +8,23 @@ Oficjalny szablon startowy dla wielomodułowych platform, systemów mikroserwiso
 
 ---
 
-## 1. Struktura Katalogów
+## 1. Struktura Katalogów i Statusy
 
-Projekt ściśle przestrzega zamkniętego kanonu katalogu `root` w modelu **Monorepo**:
+Projekt ściśle przestrzega zamkniętego kanonu katalogu `root` w modelu **Monorepo**. Szablon udostępnia ustandaryzowaną strukturę (z nadwyżką), w której każdy folder posiada określony status:
 
-| Katalog | Opis |
-| :--- | :--- |
-| [apps/](apps/README.md) | Aplikacje i moduły wykonawcze (web, mobile, game, sim) |
-| [packages/](packages/README.md) | Współdzielone biblioteki (UI, schematy, logi, core) |
-| [tests/](tests/README.md) | Globalne testy integracyjne / E2E |
-| [docs/](docs/README.md) | Dokumentacja projektowa, GDD, ADR-y |
-| [data/](data/README.md) | Lokalne bazy SQLite, zrzuty JSON, dane dev (ignorowane) |
-| [scripts/](scripts/README.md) | Automatyzacja workspace'u (Node.js, bash) |
-| [.agents/](.agents/rules/project.md) | Reguły i instrukcje domenowe dla systemów AI |
+| Katalog | Status | Kiedy stosować? |
+| :--- | :--- | :--- |
+| [apps/](apps/README.md) | 🔴 `[WYMAGANY]` | Zawsze — aplikacje i moduły wykonawcze (web, desktop, api, mobile) |
+| [packages/](packages/README.md) | 🔴 `[WYMAGANY]` | Zawsze — współdzielone moduły (w tym [schemas/](packages/schemas/README.md), [config/](packages/config/README.md)) |
+| [docs/](docs/README.md) | 🔴 `[WYMAGANY]` | Zawsze — dokumentacja platformy, [rejestr ADR](docs/adr/README.md) |
+| [tests/](tests/README.md) | 🟡 `[ZALECANY]` | Gdy workspace posiada globalne testy [E2E](tests/e2e/README.md) łączące moduły |
+| [scripts/](scripts/README.md) | 🟡 `[ZALECANY]` | Gdy workspace posiada skrypty automatyzacji CI, deploymentu lub migracji |
+| [data/](data/README.md) | ⚪ `[OPCJONALNY]` | Gdy workspace współdzieli lokalne pliki bazy SQLite, zrzuty JSON lub cache |
+| [.agents/](.agents/rules/project.md) | 🔴 `[WYMAGANY]` | Zawsze — reguły i wytyczne domenowe dla systemów AI |
 
 > [!CAUTION]
 > **Zakaz Samowolki Folderowej i Plikowej**
-> Tworzenie jakichkolwiek innych folderów w `root` (w tym folderu `src/`) jest zabronione. W korzeniu nie mogą również znajdować się żadne luźne pliki z kodem źródłowym ani danymi.
+> Tworzenie jakichkolwiek innych folderów w `root` (w tym `src/`, `assets/`, `tools/`) jest zabronione. W korzeniu nie mogą również znajdować się żadne luźne pliki z kodem źródłowym ani danymi.
 
 ---
 

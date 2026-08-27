@@ -8,11 +8,13 @@ Katalog przeznaczony na dokumentację merytoryczną, architekturę systemową or
 
 ---
 
-## 1. Struktura Dokumentacji
+## 1. Struktura i Podkatalogi Dokumentacji
 
-| Sekcja | Ścieżka | Opis |
-| :--- | :--- | :--- |
-| [Rejestr Decyzji (ADR)](adr/README.md) | [docs/adr/](adr/README.md) | Historia i uzasadnienie decyzji technologicznych workspace'u |
+| Sekcja | Ścieżka | Status | Kiedy stosować? |
+| :--- | :--- | :--- | :--- |
+| [Rejestr Decyzji (ADR)](adr/README.md) | [docs/adr/](adr/README.md) | 🔴 `[WYMAGANY]` | W każdym monorepo do rejestrowania kluczowych wyborów architektonicznych |
+| [Architektura Systemu](architecture/README.md) | [docs/architecture/](architecture/README.md) | 🟡 `[ZALECANY]` | Diagramy C4, przepływy danych między aplikacjami a serwisami |
+| [Specyfikacje API](api/README.md) | [docs/api/](api/README.md) | ⚪ `[OPCJONALNY]` | Gdy workspace wystawia publiczne/wewnętrzne kontrakty API (OpenAPI, GraphQL, gRPC) |
 
 ---
 
