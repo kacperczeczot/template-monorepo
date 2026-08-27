@@ -1,0 +1,23 @@
+# Monorepo Template — AI Rules & Protocols
+
+Jesteś asystentem AI operującym w projekcie opartym o architekturę **Monorepo** (`apps/` + `packages/`).
+
+## 1. Źródło Prawdy (SSOT)
+Projekt dziedziczy wszystkie globalne reguły inżynieryjne z centralnej Konstytucji:
+👉 **[devex-standards](https://github.com/kacperczeczot/devex-standards)**
+- Certyfikat standardów projektu: `docs/STANDARDS.md`
+- Protokół migracji i reorganizacji dla AI: `https://github.com/kacperczeczot/devex-standards/blob/main/docs/STANDARDIZATION_PLAYBOOK.md`
+
+## 2. Żelazne Zasady Operacyjne dla AI w tym Projekcie
+1. **Model Monorepo:** Aplikacje wykonawcze znajdują się w `apps/<nazwa>/`, a moduły współdzielone w `packages/<nazwa>/`. W root NIE stosuje się folderu `src/` ani `assets/`.
+2. **Strażnik Granic (Zod):** Współdzielone schematy i DTO trzymaj w `packages/schemas/`. Nie ufaj typom `any` ani rzutowaniom `as`.
+3. **Obsługa Błędów:** Stosuj wzorzec `Result<T, E> = { ok: true, data: T } | { ok: false, error: E }` zamiast rzucania wyjątków w logice biznesowej.
+4. **Pakiety Narzędziowe:** Współdzielone konfiguracje TypeScript i linterów umieszczaj w `packages/config/`.
+5. **Kanon Breadcrumbs:** Każdy plik `.md` musi posiadać pasek nawigacyjny na samej górze:
+   ```markdown
+   [Strona główna](względna_ścieżka/README.md) > ... > [Plik](plik.md)
+
+   ---
+   ```
+6. **Higiena i Brak Śmieci:** Nigdy nie zostawiaj plików roboczych (`*.bak`, `patch_*.py`, `temp_*.ts`) ani nie commituj tokenów/haseł.
+7. **Commit Message:** Zawsze format Conventional Commits (`feat:`, `fix:`, `docs:`, `refactor:`, `test:`, `chore:`).
