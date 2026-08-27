@@ -1,7 +1,3 @@
-[Strona główna](README.md)
-
----
-
 # Monorepo Project Template
 
 Oficjalny szablon startowy dla wielomodułowych platform, systemów mikroserwisowych oraz projektów multi-target w naszym ekosystemie.
