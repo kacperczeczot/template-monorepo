@@ -2,6 +2,8 @@
 
 ---
 
-# `scripts/` (Automatyzacja)
+# `scripts/` (Automatyzacja Workspace'u)
 
-Katalog przeznaczony na skrypty pomocnicze całego monorepozytorium, skrypty CI/CD, deployment i migracje (Node.js, bash, Python).
+* **Status:** 🟡 `[ZALECANY]`
+
+Katalog przeznaczony na skrypty pomocnicze całego monorepozytorium, automatyzację CI/CD, deployment i migracje bazy danych (Node.js, bash, Python).
