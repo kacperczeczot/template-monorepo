@@ -17,10 +17,8 @@ Projekt ściśle przestrzega zamkniętego kanonu katalogu `root` w modelu **Mono
 ├── packages/      # Współdzielone biblioteki (UI, schematy, logi, core)
 ├── tests/         # Globalne testy integracyjne / E2E
 ├── docs/          # Dokumentacja projektowa, GDD, ADR-y
-├── assets/        # Zasoby statyczne (grafiki, audio, modele 3D)
 ├── data/          # Lokalne bazy SQLite, zrzuty JSON, dane dev (ignorowane)
-├── scripts/       # Lekka automatyzacja (Node.js, bash)
-├── tools/         # Ciężkie narzędzia kompilacji / symulacje (C++, Rust)
+├── scripts/       # Automatyzacja workspace'u (Node.js, bash)
 └── .agents/       # Reguły i instrukcje dla systemów AI
 ```
 
