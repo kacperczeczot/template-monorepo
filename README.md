@@ -12,15 +12,15 @@ Oficjalny szablon startowy dla wielomodułowych platform, systemów mikroserwiso
 
 Projekt ściśle przestrzega zamkniętego kanonu katalogu `root` w modelu **Monorepo**:
 
-```text
-├── apps/          # Aplikacje i moduły wykonawcze (web, mobile, game, sim)
-├── packages/      # Współdzielone biblioteki (UI, schematy, logi, core)
-├── tests/         # Globalne testy integracyjne / E2E
-├── docs/          # Dokumentacja projektowa, GDD, ADR-y
-├── data/          # Lokalne bazy SQLite, zrzuty JSON, dane dev (ignorowane)
-├── scripts/       # Automatyzacja workspace'u (Node.js, bash)
-└── .agents/       # Reguły i instrukcje dla systemów AI
-```
+| Katalog | Opis |
+| :--- | :--- |
+| [apps/](apps/README.md) | Aplikacje i moduły wykonawcze (web, mobile, game, sim) |
+| [packages/](packages/README.md) | Współdzielone biblioteki (UI, schematy, logi, core) |
+| [tests/](tests/README.md) | Globalne testy integracyjne / E2E |
+| [docs/](docs/README.md) | Dokumentacja projektowa, GDD, ADR-y |
+| [data/](data/README.md) | Lokalne bazy SQLite, zrzuty JSON, dane dev (ignorowane) |
+| [scripts/](scripts/README.md) | Automatyzacja workspace'u (Node.js, bash) |
+| [.agents/](.agents/rules/universal.md) | Reguły i instrukcje dla systemów AI |
 
 > [!CAUTION]
 > **Zakaz Samowolki Folderowej i Plikowej**
