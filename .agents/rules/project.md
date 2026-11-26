@@ -1,6 +1,7 @@
 ---
 name: Reguły Projektu
 description: Zasady domenowe i specyficzne wytyczne dla tego workspace'u.
+trigger: always_on
 ---
 
 # Reguły Projektu (Monorepo)
@@ -11,7 +12,7 @@ Niniejszy plik definiuje specyfikę biznesową, domenową i operacyjną **tego k
 
 ## Standardy Globalne
 Projekt bezwzględnie dziedziczy wszystkie reguły inżynieryjne (Zod, Result Object, CSS Modules, Czystość Root, Zero Samowolki dla AI) zdefiniowane w:
-👉 **[devex-standards](file:///Users/kacper/Documents/GitHub/devex-standards/.agents/rules/universal.md)**
+👉 **[devex-standards](https://github.com/kacperczeczot/devex-standards/blob/main/.agents/rules/universal.md)**
 
 ---
 
